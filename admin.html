@@ -1,0 +1,31 @@
+
+<!DOCTYPE html>
+<html lang='ar' dir='rtl'>
+<head>
+<meta charset='UTF-8'>
+<title>لوحة التحكم | عدّين</title>
+<link rel='stylesheet' href='admin.css'>
+<script src='admin.js'></script>
+</head>
+<body onload='loadProducts()'>
+<header>
+<h1>لوحة تحكم عدّين</h1>
+</header>
+<section>
+<h2>إضافة منتج جديد</h2>
+<form onsubmit='addProduct(event)'>
+<label>اسم المنتج</label>
+<input id='name' required>
+<label>السعر</label>
+<input id='price' type='number' required>
+<label>رابط الصورة</label>
+<input id='image' required>
+<button type='submit'>إضافة</button>
+</form>
+</section>
+<section>
+<h2>المنتجات الحالية</h2>
+<div id='product-list'></div>
+</section>
+</body>
+</html>
